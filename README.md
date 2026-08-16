@@ -9,11 +9,12 @@
 
 ## 👩‍💻 About Me
 
-👩‍💻 Software Engineer with **3+ years of experience in Python, Django, FastAPI, C# and .NET**
-🧠 Hands-on experience building **AI/GenAI applications using RAG, LangChain, LangGraph, Amazon Bedrock and Strands Agents SDK**
-🏢 Previously worked at **Landis+Gyr (Smart Grid Infrastructure - TEPCO Project)**
-🚀 Experienced in building **scalable backend systems, REST APIs, AI agents and LLM-powered applications**
-☁️ Familiar with **AWS, Docker, CI/CD, PostgreSQL, SQL Server, Oracle and Vector Databases**
+* 👩‍💻 Software Engineer with **3+ years of experience** in Python, Django, FastAPI, C# & .NET
+* 🧠 Building **AI/GenAI applications** using RAG, LangChain, LangGraph & Amazon Bedrock
+* 🤖 Experienced in **AI Agents, LLM applications & Strands Agents SDK**
+* 🏢 Previously worked at **Landis+Gyr** on the Smart Grid Infrastructure - TEPCO Project
+* 🚀 Skilled in building **scalable backend systems & REST APIs**
+* ☁️ Familiar with **AWS, Docker, CI/CD, PostgreSQL, SQL Server, Oracle & Vector Databases**
 -----------------------
 
 ## 🛠 Tech Stack
