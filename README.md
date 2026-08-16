@@ -7,50 +7,89 @@
 
 ---
 
-## 👩‍💻 About Me  
+## 👩‍💻 About Me
 
-👩‍💻 Software Engineer with **2.8+ years of experience in .NET (C#, SQL Server, Oracle)**  
-🏢 Previously worked at **Landis+Gyr (Smart Grid Infrastructure - TEPCO Project)**  
-🐍 Currently transitioning into **Python Developer roles (Django, FastAPI)**  
-🚀 Passionate about building scalable backend systems and full-stack applications  
+👩‍💻 Software Engineer with **3+ years of experience in Python, Django, FastAPI, C# and .NET**
+🧠 Hands-on experience building **AI/GenAI applications using RAG, LangChain, LangGraph, Amazon Bedrock and Strands Agents SDK**
+🏢 Previously worked at **Landis+Gyr (Smart Grid Infrastructure - TEPCO Project)**
+🚀 Experienced in building **scalable backend systems, REST APIs, AI agents and LLM-powered applications**
+☁️ Familiar with **AWS, Docker, CI/CD, PostgreSQL, SQL Server, Oracle and Vector Databases**
+-----------------------
 
----
+## 🛠 Tech Stack
 
-## 🛠 Tech Stack  
+### 💻 Languages
 
-### 💻 Languages  
-![C#](https://img.shields.io/badge/C%23-333333?style=flat&logo=c-sharp&logoColor=239120)  
-![Python](https://img.shields.io/badge/Python-333333?style=flat&logo=python)  
-![SQL](https://img.shields.io/badge/SQL-333333?style=flat&logo=postgresql)
+![C#](https://img.shields.io/badge/C%23-333333?style=flat\&logo=c-sharp\&logoColor=239120)
+![Python](https://img.shields.io/badge/Python-333333?style=flat\&logo=python)
+![Golang](https://img.shields.io/badge/Go-333333?style=flat\&logo=go)
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat\&logo=javascript)
 
-### 🌐 Frontend  
-![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat&logo=html5)  
-![CSS3](https://img.shields.io/badge/CSS3-333333?style=flat&logo=css3&logoColor=1572B6)  
-![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat&logo=javascript)  
-![React](https://img.shields.io/badge/React-333333?style=flat&logo=react)  
+### 🌐 Frontend
 
-### ⚙️ Backend & Frameworks  
-![.NET](https://img.shields.io/badge/.NET-333333?style=flat&logo=dotnet)  
-![Django](https://img.shields.io/badge/Django-333333?style=flat&logo=django)  
-![FastAPI](https://img.shields.io/badge/FastAPI-333333?style=flat&logo=fastapi)  
+![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat\&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-333333?style=flat\&logo=css3\&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat\&logo=javascript)
+![React](https://img.shields.io/badge/React-333333?style=flat\&logo=react)
 
-### 🗄️ Databases  
-![SQL Server](https://img.shields.io/badge/SQL%20Server-333333?style=flat&logo=microsoft-sql-server)  
-![Oracle](https://img.shields.io/badge/Oracle-333333?style=flat&logo=oracle)  
+### ⚙️ Backend & Frameworks
 
-### 🔧 Tools  
-![Git](https://img.shields.io/badge/Git-333333?style=flat&logo=git)  
-![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat&logo=github)  
-![VS Code](https://img.shields.io/badge/VS%20Code-333333?style=flat&logo=visual-studio-code)  
+![.NET](https://img.shields.io/badge/.NET-333333?style=flat\&logo=dotnet)
+![Django](https://img.shields.io/badge/Django-333333?style=flat\&logo=django)
+![Django REST Framework](https://img.shields.io/badge/DRF-333333?style=flat\&logo=django)
+![FastAPI](https://img.shields.io/badge/FastAPI-333333?style=flat\&logo=fastapi)
 
----
+### 🗄️ Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333333?style=flat\&logo=postgresql)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-333333?style=flat\&logo=microsoft-sql-server)
+![Oracle](https://img.shields.io/badge/Oracle-333333?style=flat\&logo=oracle)
+![MongoDB](https://img.shields.io/badge/MongoDB-333333?style=flat\&logo=mongodb)
+
+### 🧠 AI & GenAI
+
+![LangChain](https://img.shields.io/badge/LangChain-333333?style=flat\&logo=langchain)
+![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=flat)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-333333?style=flat\&logo=amazon-aws)
+![RAG](https://img.shields.io/badge/RAG-333333?style=flat)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-333333?style=flat)
+![Qdrant](https://img.shields.io/badge/Qdrant-333333?style=flat)
+![pgvector](https://img.shields.io/badge/pgvector-333333?style=flat\&logo=postgresql)
+![Claude AI](https://img.shields.io/badge/Claude%20AI-333333?style=flat)
+![Strands Agents SDK](https://img.shields.io/badge/Strands%20Agents%20SDK-333333?style=flat)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-333333?style=flat)
+
+### ☁️ Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-333333?style=flat\&logo=amazon-aws)
+![Docker](https://img.shields.io/badge/Docker-333333?style=flat\&logo=docker)
+![Jenkins](https://img.shields.io/badge/Jenkins-333333?style=flat\&logo=jenkins)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-333333?style=flat)
+
+### 📊 Data Engineering & Analytics
+
+![Power BI](https://img.shields.io/badge/Power%20BI-333333?style=flat\&logo=powerbi)
+![ETL](https://img.shields.io/badge/ETL-333333?style=flat)
+![Data Migration](https://img.shields.io/badge/Data%20Migration-333333?style=flat)
+![Data Mapping](https://img.shields.io/badge/Data%20Mapping-333333?style=flat)
+
+### 🔧 Development Tools
+
+![Git](https://img.shields.io/badge/Git-333333?style=flat\&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat\&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-333333?style=flat\&logo=visual-studio-code)
+![Postman](https://img.shields.io/badge/Postman-333333?style=flat\&logo=postman)
+![Jira](https://img.shields.io/badge/Jira-333333?style=flat\&logo=jira)
+
 
 ## 🚀 Current Focus  
 
-- 🔄 Transitioning from **.NET → Python Backend Development**  
-- 📦 Building projects using **Django & FastAPI**  
-- 🧠 Strengthening **DSA & System Design basics**  
-- 🌐 Working on **Full Stack (React + Python)** projects  
+* 🧠 Building **AI/GenAI applications and Agentic AI systems**
+* 🔍 Working with **RAG, Vector Databases, LangChain & LangGraph**
+* 🤖 Building AI agents using **Amazon Bedrock & Strands Agents SDK**
+* ⚙️ Developing scalable backend services using **Python, Django & FastAPI**
+* ☁️ Exploring **AWS, Docker, CI/CD and production AI architectures**
+* 🏗️ Strengthening **System Design, DSA and scalable backend architecture**
 
 ---
 
